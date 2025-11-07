@@ -4,8 +4,8 @@ Dense image prediction tasks require both strong semantic category information a
 effectively applied to downstream applications. However, existing networks typically fuse deep coarse features with adjacent fine
 features directly through upsampling. Such a straightforward upsampling strategy not only blurs boundaries due to the loss of
 high-frequency information, but also amplifies intra-class conflicts caused by high-frequency interference within the same object.
-To address these issues, this paper proposes an Adaptive High–Low Frequency Collaborative Auxiliary Feature Alignment Network(AHLFNet),
-which consists of an Adaptive Low-Frequency Multi-Kernel Smoothing Unit(ALFU), a Gate-Controlled Selector(GCS),
+To address these issues, this paper proposes an Adaptive High–Low Frequency Collaborative Auxiliary Feature Alignment Network(AHLFNet),
+which consists of an Adaptive Low-Frequency Multi-Kernel Smoothing Unit(ALFU), a Gate-Controlled Selector(GCS),
 and an Adaptive High-Frequency Edge Enhancement Unit(AHFU). The ALFU suppresses high-frequency components
 within objects, mitigating interference during upsampling and thereby reducing intra-class conflicts. The GCS adaptively chooses
 suitable convolutional kernels based on the size of similar regions to ensure accurate upsampled features. The AHFU preserves
